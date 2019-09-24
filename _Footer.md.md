@@ -11,5 +11,5 @@
 <p>Editing mathematical formula online:</p>
 <a target="blank" href="https://www.codecogs.com/latex/eqneditor.php">在线公式编辑器</a><br>
 <br>
-<p><font color=#CDCDC1">target属性无效，请右键在新标签页打开链接</font></p>
+<p style=""><font color="#CDCDC1">target属性无效，请右键在新标签页打开链接</font></p>
 ## <span>Javascript学习</span>
