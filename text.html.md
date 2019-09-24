@@ -1,1 +1,0 @@
-<p style="color: #CDCDC1">test</p>
