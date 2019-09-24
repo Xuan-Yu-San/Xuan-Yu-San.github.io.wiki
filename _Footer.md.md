@@ -2,7 +2,7 @@
 ## <span>Some Website</span>
 Some useful websites for 
 Creating an online href for your pictures:
-<a href="http://sm.ms" target="blank">1</a>
+<a target="blank" href="http://sm.ms">1</a>
 
 Offering font family for your passages:
 http://www.fontawesome.com.cn
