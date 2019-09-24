@@ -1,1 +1,1 @@
-<font color="#CDCDC1">test</font>
+<p style="color:#CDCDC1">test</p>
